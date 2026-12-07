@@ -4,7 +4,7 @@ Panel interactivo que funciona sin internet, con pestañas por tema
 (personal, talento humano, clientes, cartera, finanzas, riesgos),
 fichas flotantes y gráficos clicables.
 
-**Ver demo:** https://TU-USUARIO.github.io/dashboard-banco-demo/
+**Ver demo:**  https://ecocultura.github.io/dashboard-banco-demo/
 
 ## Datos
 Todos los datos son sintéticos, generados aleatoriamente.
